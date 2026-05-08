@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tu Animal Favorito</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f3460 0%, #16213e 50%, #1a1a2e 100%);
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 3rem 2.5rem;
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    .emoji { font-size: 4.5rem; margin-bottom: 1rem; animation: bounce 1s infinite alternate; }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-12px); }
+    }
+
+    h2 { font-size: 1.1rem; color: rgba(255,255,255,0.55); margin-bottom: 0.6rem; }
+
+    /* El nombre del animal se muestra aquí con estilo destacado */
+    .animal-name {
+      font-size: 2.6rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #f5a623, #e94560);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1.8rem;
+      text-transform: capitalize;
+      word-break: break-word;
+    }
+
+    p { color: rgba(255,255,255,0.6); margin-bottom: 2rem; font-size: 0.95rem; }
+
+    a {
+      display: inline-block;
+      padding: 0.75rem 2rem;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #e94560, #f5a623);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity 0.3s;
+    }
+
+    a:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">✨</div>
+    <h2>Tu animal favorito es:</h2>
+
+    <!--
+      El servidor reemplaza el marcador {{ANIMAL}} con el nombre real
+      antes de enviar esta página al navegador.
+    -->
+    <div class="animal-name">{{ANIMAL}}</div>
+
+    <p>¡Genial elección! El servidor Node.js interceptó tu respuesta<br/>
+       y recargó esta nueva página con tu dato.</p>
+
+    <a href="/">← Volver al inicio</a>
+  </div>
+</body>
+</html>

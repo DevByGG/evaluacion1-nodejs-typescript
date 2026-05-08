@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi Animal Favorito</title>
+  <style>
+    /* Estilos generales de la página */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 3rem 2.5rem;
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    .emoji { font-size: 4rem; margin-bottom: 1rem; }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(90deg, #e94560, #f5a623);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p { color: rgba(255,255,255,0.65); margin-bottom: 2rem; font-size: 0.95rem; }
+
+    /* Campo de texto */
+    input[type="text"] {
+      width: 100%;
+      padding: 0.85rem 1.2rem;
+      border-radius: 10px;
+      border: 2px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.06);
+      color: #fff;
+      font-size: 1rem;
+      outline: none;
+      transition: border 0.3s;
+      margin-bottom: 1.2rem;
+    }
+
+    input[type="text"]:focus { border-color: #e94560; }
+    input[type="text"]::placeholder { color: rgba(255,255,255,0.35); }
+
+    /* Botón de envío */
+    button {
+      width: 100%;
+      padding: 0.85rem;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #e94560, #f5a623);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      transition: opacity 0.3s, transform 0.15s;
+    }
+
+    button:hover  { opacity: 0.88; }
+    button:active { transform: scale(0.97); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">🐾</div>
+    <h1>Animal Favorito</h1>
+    <p>Ingresa el nombre de tu animal favorito y presiona el botón para continuar.</p>
+
+    <!--
+      El formulario envía los datos al servidor mediante POST hacia /animal.
+      Node.js recibirá el campo "animal" e interceptará la petición.
+    -->
+    <form action="/animal" method="POST">
+      <input
+        type="text"
+        name="animal"
+        placeholder="Ej: León, Delfín, Águila..."
+        required
+        autocomplete="off"
+      />
+      <button type="submit">Ver mi animal ➜</button>
+    </form>
+  </div>
+</body>
+</html>
