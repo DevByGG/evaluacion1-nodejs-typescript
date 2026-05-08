@@ -1,12 +1,11 @@
 # Evaluación N.º 1 — Node.js y TypeScript
 
-> **Unidad Curricular:** Programación del Lado Servidor  
-> **Ponderación:** 25 % (5 puntos)  
-> **Estudiante:** [Tu Nombre Completo]
+> **Unidad Curricular:** Programación III    
+> **Estudiante:** Greys Graterol
 
 ---
 
-## 📁 Estructura del Repositorio
+## Estructura del Repositorio
 
 ```
 evaluacion1-nodejs-typescript/
@@ -23,7 +22,7 @@ evaluacion1-nodejs-typescript/
 
 ---
 
-## ✅ Requisitos Previos
+## Requisitos Previos
 
 Antes de ejecutar cualquier ejercicio, asegúrate de tener instalado:
 
@@ -36,7 +35,7 @@ Antes de ejecutar cualquier ejercicio, asegúrate de tener instalado:
 
 ---
 
-## 🚀 Ejercicio 1 — Servidor Node.js con Dos Vistas
+## Ejercicio 1 — Servidor Node.js con Dos Vistas
 
 ### ¿Qué hace?
 Solicita al usuario el nombre de su animal favorito mediante un formulario HTML. Node.js intercepta la petición POST, extrae el nombre y redirige a una segunda página que muestra el dato recibido.
@@ -72,7 +71,7 @@ Presionar `Ctrl + C` en la terminal.
 
 ---
 
-## 🚀 Ejercicio 2 — Enumeraciones en TypeScript
+## Ejercicio 2 — Enumeraciones en TypeScript
 
 ### ¿Qué hace?
 Define dos enumeraciones (`GeneroPelicula` y `PaisPelicula`), una interfaz `Pelicula` y un arreglo de películas. Muestra en consola los valores de los enums y la lista completa de películas con su género, país y año.
@@ -99,18 +98,18 @@ node dist/peliculas.js
         EJERCICIO 2 – Enumeraciones en TypeScript       
 ═══════════════════════════════════════════════════════
 
-📽️  Géneros disponibles en el enum GeneroPelicula:
+Géneros disponibles en el enum GeneroPelicula:
    1. Acción
    2. Comedia
    3. Drama
    ...
 
-🌍  Países disponibles en el enum PaisPelicula:
+Países disponibles en el enum PaisPelicula:
    1. Estados Unidos
    2. México
    ...
 
-🎬  Lista de películas:
+ Lista de películas:
 ──────────────────────────────────────────────────────
   [1] El Señor de los Anillos
       Género : Fantasía
@@ -118,13 +117,6 @@ node dist/peliculas.js
       Año    : 2001
   ...
 ```
-
----
-
-## 📄 Documento Académico
-
-El trabajo incluye un documento Word con formato APA que explica en detalle ambos ejercicios, el marco teórico, el código desarrollado y lo aprendido durante la actividad.
-
 ---
 
 ## 🔗 Tecnologías Utilizadas
